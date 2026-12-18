@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 486 207" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Gated Residual Tokenization</title>
+  <desc id="desc">An orange ball moves across a fixed landscape. The reference frame is encoded in full. Later frames update the two patches at the previous and current positions of the ball.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#cfe5e4"/><stop offset="1" stop-color="#fff9ea"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#bbded8"/><stop offset="1" stop-color="#e5f0e7"/>
+    </linearGradient>
+    <clipPath id="crop"><rect width="144" height="90" rx="6"/></clipPath>
+    <path id="tree" d="M0-15-3-7h1l-3 5h4v3h2v-3h4L2-7h1Z" fill="#205665"/>
+    <g id="view" clip-path="url(#crop)">
+      <rect width="144" height="90" fill="url(#sky)"/>
+      <path d="M0 39 19 32l14 9 11-5 21 10 18-19 17 16 23-9 21-15v53H0Z" fill="#95c3c3"/>
+      <path d="M0 28 21 46l13-3 26 14 29-12 9 4 46-19v42H0Z" fill="#589a9a"/>
+      <path d="m0 43 37 9 29 11 23-7 9 1 46-15v30H0Z" fill="#32777a"/>
+      <path d="M0 62h144v28H0Z" fill="url(#water)"/>
+      <path d="M48 66h28m14 7h25m-69 5h27m4 6h13M32 70h22m36-3h11" stroke="#fcfaf3" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M0 53Q13 54 32 60L51 63H0zm144 3-32 6h32zm0 19q-29 4-39 15h39z" fill="#205665"/>
+      <path d="M0 69q38 8 63 21H0Z" fill="#174558"/>
+      <use href="#tree" transform="translate(8 73) scale(1.9)"/><use href="#tree" transform="translate(18 77) scale(1.4)"/>
+      <use href="#tree" transform="translate(130 80) scale(1.6)"/><use href="#tree" transform="translate(140 76) scale(2.2)"/>
+      <path d="M27 45Q72 -24 117 45" stroke="#18424c" stroke-linecap="round" stroke-dasharray="2 4" stroke-width="1.2"/>
+      <rect x=".5" y=".5" width="143" height="89" rx="5.5" stroke="#173945" stroke-opacity=".11"/>
+    </g>
+    <g id="ball"><circle r="7.6" fill="#fbfaf5"/><circle r="6.2" fill="#ed612d"/><circle cx="-1.5" cy="-2" r="1.9" fill="#ffb084"/></g>
+    <path id="arrow" d="M0 0h12m-4-4 4 4-4 4" stroke="#458281" stroke-linecap="round" stroke-width="1.6"/>
+    <pattern id="cells" width="18" height="13" patternUnits="userSpaceOnUse"><rect width="16" height="11" x="1" y="1" rx="1.6" fill="#d9e8e6"/></pattern>
+    <pattern id="ref" width="18" height="13" patternUnits="userSpaceOnUse"><rect width="16" height="11" x="1" y="1" rx="1.6" fill="#298580"/></pattern>
+    <rect id="patch" x="1" y="1" width="16" height="11" rx="1.6" fill="#e66131"/>
+  </defs>
+  <g font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#486170" text-anchor="middle">
+    <text x="72" y="14">Reference frame</text><text x="243" y="14">Frame 2</text><text x="414" y="14">Frame 3</text>
+  </g>
+  <g transform="translate(0 25)">
+    <use href="#view"/><use href="#view" x="171"/><use href="#view" x="342"/>
+    <use href="#ball" x="27" y="45"/><use href="#ball" x="252" y="10.5"/><use href="#ball" x="459" y="45"/>
+    <use href="#arrow" x="151" y="45"/><use href="#arrow" x="322" y="45"/>
+  </g>
+  <path d="M72 118v15m171-15v15m171-15v15" stroke="#6d9392" stroke-dasharray="2.5 2.5"/>
+  <g transform="translate(0 139)">
+    <rect width="144" height="65" fill="url(#ref)"/>
+    <g transform="translate(171)"><rect width="144" height="65" fill="url(#cells)"/><use href="#patch" x="18" y="26"/><use href="#patch" x="72"/></g>
+    <g transform="translate(342)"><rect width="144" height="65" fill="url(#cells)"/><use href="#patch" x="72"/><use href="#patch" x="108" y="26"/></g>
+  </g>
+</svg>
