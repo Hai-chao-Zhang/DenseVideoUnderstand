@@ -1,4 +1,5 @@
-/* The two media widgets share the site's text styles and a fixed video aspect ratio. */
+/* Keep direct links anchored as the leaderboard fills in above the videos. */
+html:has(#videos:target, #posts:target, #blog:target) { scroll-behavior: auto; }
 .video-section, .blog-section { padding-block: 25px 28px; border-top: 1px solid var(--line); }
 .video-heading, .video-meta { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 5px 12px; }
 .video-heading, .blog-section h2 { margin-bottom: 17px; }
@@ -6,6 +7,7 @@
 .video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px; }
 .video-frame { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 5px; background: var(--ink); }
 .video-frame > .twitter-tweet, .video-frame > iframe { width: 100% !important; max-width: none !important; margin: 0 !important; }
+.video-frame iframe { min-width: 0; max-width: 100%; }
 .video-frame blockquote, .video-frame blockquote a, .video-frame img { display: block; width: 100%; height: 100%; }
 .video-frame img { object-fit: cover; }
 .video-frame blockquote span { position: absolute; inset: 50% auto auto 50%; transform: translate(-50%, -50%); background: rgba(18, 33, 47, .92); color: #fff; padding: 9px 17px; border-radius: 30px; font-size: 13px; white-space: nowrap; }
@@ -35,7 +37,7 @@
   .frame-comparison { max-width: 440px; }
 }
 @media (max-width: 700px) {
-  .video-grid { grid-template-columns: 1fr; }
+  .video-grid { grid-template-columns: minmax(0, 1fr); }
   .frame-comparison { padding: 14px; }
   .frame-sequence { gap: 12px; }
   .frame-sequence b { width: 24px; }
