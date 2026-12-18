@@ -143,11 +143,13 @@ If you find DIVE-Bench or GRT useful, please cite our work and state the
 paper version and evaluation protocol used:
 
 ```bibtex
-@article{zhang2025dive,
-  title={Dense Video Understanding with Gated Residual Tokenization},
+@inproceedings{zhang2026dive,
+  title={Dive-bench: Codec-style high-fps video understanding},
   author={Zhang, Haichao and Chai, Wenhao and He, Shwai and Li, Ang and Fu, Yun},
-  journal={arXiv preprint arXiv:2509.14199},
-  year={2025}
+  booktitle={European Conference on Computer Vision},
+  pages={418--435},
+  year={2026},
+  organization={Springer}
 }
 ```
 
