@@ -17,6 +17,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Newsreader:opsz,wght@6..72,500;6..72,600&amp;display=swap" rel="stylesheet">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect rx='20' width='100' height='100' fill='%2312212f'/%3E%3Cpath d='M20 64V29h25c20 0 33 12 33 35S65 91 45 91H20V64zm18 11h7c10 0 15-3 15-13 0-12-6-17-16-17h-6v30z' fill='%23f4f1e8'/%3E%3Ccircle cx='78' cy='23' r='9' fill='%23df5d3b'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css?v=20261026-leaderboard-v2">
+  <link rel="stylesheet" href="media.css?v=20261218-dive-videos">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -25,7 +26,7 @@
     <a class="brand" href="#top" aria-label="DIVE-Bench home"><span class="brand-mark" aria-hidden="true">D</span><span>DIVE<span class="brand-light">–Bench</span></span></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">Toggle navigation</span><span></span><span></span></button>
     <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-      <a href="#leaderboard">Leaderboard</a><a href="#benchmark">Benchmark</a><a href="#method">GRT</a><a href="#evaluate">Reproduce</a><a href="#citation">Cite</a>
+      <a href="#leaderboard">Leaderboard</a><a href="#benchmark">Benchmark</a><a href="#method">GRT</a><a href="#posts">Posts</a><a href="#blog">Blog</a><a href="#evaluate">Reproduce</a><a href="#citation">Cite</a>
     </nav>
   </header>
   <main id="main-content">
@@ -39,6 +40,7 @@
         <a href="https://github.com/Hai-chao-Zhang/DenseVideoUnderstand/tree/main">Code</a>
         <a href="https://huggingface.co/datasets/haichaozhang/DenseVideoEvaluation">Educational dataset (gated)</a>
         <a href="https://arxiv.org/abs/2509.14199">Earlier arXiv</a>
+        <a href="#videos">Videos</a>
       </div>
     </section>
     <section class="section-shell leaderboard-section" id="leaderboard" aria-labelledby="leaderboard-title">
@@ -147,6 +149,73 @@
       </ol>
       <p class="method-note">Current released profiles use eight sampled frames and keep the token count unchanged. Scene merging is an optional method component, disabled in these profiles. Patch reuse does not measure end-to-end FLOPs or establish high-FPS performance.</p>
     </section>
+    <section class="section-shell video-section" id="videos" aria-labelledby="posts">
+      <div class="video-heading">
+        <h2 id="posts">Video posts</h2>
+        <time datetime="2026-12-17">December 17, 2026</time>
+      </div>
+      <div class="video-grid">
+        <article aria-labelledby="grt-video-title">
+          <div class="video-frame">
+            <blockquote class="twitter-tweet" data-media-max-width="640" data-dnt="true" data-lang="en">
+              <a href="https://x.com/wenhaocha1/status/2133638322123944185" target="_blank" rel="noopener noreferrer">
+                <img src="https://pbs.twimg.com/amplify_video_thumb/2133637145218977792/img/pSweOHfugddKcmXn.jpg" width="1920" height="1080" alt="A moving ball and the patches that change along its path" loading="lazy" referrerpolicy="no-referrer">
+                <span>Watch on X</span>
+              </a>
+            </blockquote>
+          </div>
+          <div class="video-meta">
+            <span>Wenhao Chai <time datetime="PT5S">0:05</time></span>
+            <a href="https://x.com/wenhaocha1/status/2133638322123944185" target="_blank" rel="noopener noreferrer" aria-label="Wenhao Chai’s original post on X">View post on X <span aria-hidden="true">↗</span></a>
+          </div>
+          <h3 id="grt-video-title">How GRT follows a moving ball</h3>
+          <p>As the ball moves, GRT updates the patches along its path and reuses the background. Compare the two rows to see how many patches each frame needs.</p>
+        </article>
+        <article aria-labelledby="astra-video-title">
+          <div class="video-frame">
+            <blockquote class="twitter-tweet" data-media-max-width="640" data-dnt="true" data-lang="en">
+              <a href="https://x.com/purshow04/status/2133628622401601651" target="_blank" rel="noopener noreferrer">
+                <img src="https://pbs.twimg.com/amplify_video_thumb/2133628485373730816/img/XzsMTRvqIBcLpL41.jpg" width="1920" height="1080" alt="A comparison of aligned and shifted patches in a video compression experiment" loading="lazy" referrerpolicy="no-referrer">
+                <span>Watch on X</span>
+              </a>
+            </blockquote>
+          </div>
+          <div class="video-meta">
+            <span>Yuwei Niu <time datetime="PT19S">0:19</time></span>
+            <a href="https://x.com/purshow04/status/2133628622401601651" target="_blank" rel="noopener noreferrer" aria-label="Yuwei Niu’s original post on X">View post on X <span aria-hidden="true">↗</span></a>
+          </div>
+          <h3 id="astra-video-title">Probing GPT-6.3 Astra’s video compression</h3>
+          <p>In this experiment, shifting a square by one pixel changed how many tokens Astra used and whether it could locate the square.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell blog-section" id="blog" aria-labelledby="blog-title">
+      <h2 id="blog-title">Blog</h2>
+      <article class="blog-feature">
+        <div>
+          <p class="blog-byline">LMMs-Lab · Yuwei Niu and LMMs-Evangelist · <time datetime="2026-12-17">December 17, 2026</time></p>
+          <h3><a href="https://www.lmms-lab.com/posts/openai-visual-token-compression/" target="_blank" rel="noopener noreferrer">How Does Astra Compress Visual Context? <span aria-hidden="true">↗</span></a></h3>
+          <p>Section 7 connects Astra’s measured token counts to the patch selection rule we introduced in DIVE-Bench. Both GRT and the authors’ proposed explanation use local structural similarity (SSIM). GRT can compare successive frames throughout a scene, while the counts for Astra suggest separate pairs.</p>
+          <div class="project-links">
+            <a href="https://www.lmms-lab.com/posts/openai-visual-token-compression/" target="_blank" rel="noopener noreferrer">Read the blog <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Purshow/astra-video-probe" target="_blank" rel="noopener noreferrer">Experiments and data <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure class="frame-comparison">
+          <figcaption>Which frames are compared?</figcaption>
+          <div class="frame-row">
+            <span>GRT in one scene</span>
+            <span class="frame-sequence" role="img" aria-label="GRT can compare frames 1 and 2, 2 and 3, then 3 and 4."><b>1</b><b>2</b><b>3</b><b>4</b></span>
+          </div>
+          <div class="frame-row">
+            <span>Astra (inferred)</span>
+            <span class="frame-sequence pairs" role="img" aria-label="The inferred Astra rule compares frames 1 and 2, then 3 and 4."><b>1</b><b>2</b><b>3</b><b>4</b></span>
+          </div>
+        </figure>
+      </article>
+    </section>
+
     <section class="section-shell evaluate-section" id="evaluate" aria-labelledby="evaluate-title">
       <h2 id="evaluate-title">Reproduce the results</h2>
       <p class="section-intro">Rebuild the published tables from the numerical evidence, or follow the linked protocols for model inference.</p>
@@ -186,16 +255,17 @@ python -m tools.densevideo.build_complete_leaderboard --output outputs/leaderboa
     <section class="section-shell citation-section" id="citation" aria-labelledby="citation-title">
       <h2 id="citation-title">Citation</h2>
       <details class="disclosure"><summary>BibTeX and paper versions</summary><div class="disclosure-body">
+        <p><a href="citation.bib" download>Download BibTeX</a> · ECCV 2026, pp. 418–435.</p>
         <p>The arXiv version covers the earlier educational scope. The released manuscript includes both tasks; its remaining protocol differences are recorded in the <a href="https://github.com/Hai-chao-Zhang/DenseVideoUnderstand/blob/main/docs/PUBLICATION_AUDIT.md">publication audit</a>.</p>
         <div class="bibtex-card">
           <button class="copy-button copy-bibtex" type="button" data-copy-target="bibtex-code">Copy BibTeX</button>
-          <pre tabindex="0"><code id="bibtex-code">@article{zhang2025dive,
-  title   = {Dense Video Understanding with
-             Gated Residual Tokenization},
-  author  = {Zhang, Haichao and Chai, Wenhao and
-             He, Shwai and Li, Ang and Fu, Yun},
-  journal = {arXiv preprint arXiv:2509.14199},
-  year    = {2025}
+          <pre tabindex="0"><code id="bibtex-code">@inproceedings{zhang2026dive,
+  title={Dive-bench: Codec-style high-fps video understanding},
+  author={Zhang, Haichao and Chai, Wenhao and He, Shwai and Li, Ang and Fu, Yun},
+  booktitle={European Conference on Computer Vision},
+  pages={418--435},
+  year={2026},
+  organization={Springer}
 }</code></pre>
         </div>
 
@@ -206,5 +276,6 @@ python -m tools.densevideo.build_complete_leaderboard --output outputs/leaderboa
   <script src="data/leaderboard.js?v=1f1b5a79c74ff763" defer></script>
   <script src="data/public-audit.js?v=20261026-leaderboard-v2" defer></script>
   <script src="app.js?v=20261026-leaderboard-v2" defer></script>
+  <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 </body>
 </html>

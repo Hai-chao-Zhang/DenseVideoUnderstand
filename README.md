@@ -371,11 +371,13 @@ accelerate launch   --num_processes=1   -m lmms_eval   --model llava_ov_dense_vi
 ## 📜 Citation
 If you find DIVE/GRT useful, please cite:
 ```bibtex
-@article{zhang2025dive,
-  title={Dense Video Understanding with Gated Residual Tokenization},
-  author={Haichao Zhang and Wenhao Chai and Shwai He and Ang Li and Yun Fu},
-  journal={arXiv preprint arXiv:2509.14199},
-  year={2025}
+@inproceedings{zhang2026dive,
+  title={Dive-bench: Codec-style high-fps video understanding},
+  author={Zhang, Haichao and Chai, Wenhao and He, Shwai and Li, Ang and Fu, Yun},
+  booktitle={European Conference on Computer Vision},
+  pages={418--435},
+  year={2026},
+  organization={Springer}
 }
 ```
 
